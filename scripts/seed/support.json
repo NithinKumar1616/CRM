@@ -1,0 +1,14 @@
+[
+  {"title": "Login issue", "description": "Cannot login to dashboard", "status": "OPEN", "priority": "HIGH", "customerName": "Acme Corp"},
+  {"title": "Feature request", "description": "Need export functionality", "status": "OPEN", "priority": "MEDIUM", "customerName": "TechStart Inc"},
+  {"title": "Performance problem", "description": "Slow page load", "status": "OPEN", "priority": "HIGH", "customerName": "Global Systems"},
+  {"title": "Billing question", "description": "Invoice discrepancy", "status": "OPEN", "priority": "LOW", "customerName": "Metro Solutions"},
+  {"title": "API error", "description": "500 error on API call", "status": "OPEN", "priority": "HIGH", "customerName": "Pacific Tech"},
+  {"title": "UI bug", "description": "Button not clickable", "status": "OPEN", "priority": "MEDIUM", "customerName": "Bay Area Innovations"},
+  {"title": "Data sync issue", "description": "Data not syncing", "status": "OPEN", "priority": "HIGH", "customerName": "Windy City Corp"},
+  {"title": "Feature question", "description": "How to use feature X", "status": "OPEN", "priority": "LOW", "customerName": "Emerald Systems"}
+]
+
+
+
+

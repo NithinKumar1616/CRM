@@ -1,0 +1,18 @@
+[
+  {"title": "Dark mode support", "description": "Add dark mode theme option", "upvotes": 45},
+  {"title": "Bulk operations", "description": "Allow bulk edit/delete", "upvotes": 38},
+  {"title": "Advanced filtering", "description": "More filter options for lists", "upvotes": 32},
+  {"title": "Mobile app", "description": "Native mobile application", "upvotes": 28},
+  {"title": "Real-time notifications", "description": "Push notifications for updates", "upvotes": 25},
+  {"title": "Custom dashboards", "description": "User-configurable dashboards", "upvotes": 22},
+  {"title": "API webhooks", "description": "Webhook support for integrations", "upvotes": 20},
+  {"title": "Export to PDF", "description": "PDF export functionality", "upvotes": 18},
+  {"title": "Multi-language support", "description": "Internationalization", "upvotes": 15},
+  {"title": "Advanced analytics", "description": "More detailed analytics", "upvotes": 12},
+  {"title": "SSO integration", "description": "Single sign-on support", "upvotes": 10},
+  {"title": "Audit logs", "description": "Comprehensive audit logging", "upvotes": 8}
+]
+
+
+
+

@@ -1,0 +1,12 @@
+{
+  "campaigns": [
+    {"name": "Q1 Product Launch", "status": "ACTIVE", "conversions": 125}
+  ],
+  "abTests": [
+    {"name": "Email Subject Test", "variantAConversions": 30, "variantBConversions": 45}
+  ]
+}
+
+
+
+

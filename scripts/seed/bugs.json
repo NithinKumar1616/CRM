@@ -1,0 +1,11 @@
+[
+  {"title": "Memory leak in dashboard", "description": "Dashboard consumes increasing memory over time", "status": "OPEN", "severity": "HIGH"},
+  {"title": "API timeout error", "description": "API calls timeout after 30s", "status": "OPEN", "severity": "MEDIUM"},
+  {"title": "UI alignment issue", "description": "Sidebar misaligned on mobile", "status": "OPEN", "severity": "LOW"},
+  {"title": "Database connection pool exhausted", "description": "Connection pool runs out under load", "status": "IN_PROGRESS", "severity": "HIGH"},
+  {"title": "Export CSV missing columns", "description": "CSV export missing some data columns", "status": "RESOLVED", "severity": "MEDIUM"}
+]
+
+
+
+

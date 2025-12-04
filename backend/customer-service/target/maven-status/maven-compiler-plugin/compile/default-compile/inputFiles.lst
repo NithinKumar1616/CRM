@@ -1,0 +1,7 @@
+/Users/184nithin/Desktop/Trasng/backend/customer-service/src/main/java/com/trasng/customer/service/EventPublisher.java
+/Users/184nithin/Desktop/Trasng/backend/customer-service/src/main/java/com/trasng/customer/controller/CustomerController.java
+/Users/184nithin/Desktop/Trasng/backend/customer-service/src/main/java/com/trasng/customer/repository/CustomerRepository.java
+/Users/184nithin/Desktop/Trasng/backend/customer-service/src/main/java/com/trasng/customer/service/CustomerService.java
+/Users/184nithin/Desktop/Trasng/backend/customer-service/src/main/java/com/trasng/customer/entity/Customer.java
+/Users/184nithin/Desktop/Trasng/backend/customer-service/src/main/java/com/trasng/customer/CustomerServiceApplication.java
+/Users/184nithin/Desktop/Trasng/backend/customer-service/src/main/java/com/trasng/customer/config/RabbitMQConfig.java

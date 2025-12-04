@@ -1,0 +1,18 @@
+[
+  {"name": "Acme Corp", "email": "contact@acme.com", "region": "Eluru", "hardwareUnits": 15, "status": "ACTIVE"},
+  {"name": "TechStart Inc", "email": "info@techstart.com", "region": "Eluru", "hardwareUnits": 12, "status": "ACTIVE"},
+  {"name": "Global Systems", "email": "sales@globalsys.com", "region": "Eluru", "hardwareUnits": 18, "status": "ACTIVE"},
+  {"name": "Metro Solutions", "email": "hello@metrosol.com", "region": "New York", "hardwareUnits": 25, "status": "ACTIVE"},
+  {"name": "Pacific Tech", "email": "contact@pactech.com", "region": "Los Angeles", "hardwareUnits": 20, "status": "ACTIVE"},
+  {"name": "Bay Area Innovations", "email": "info@bayinnov.com", "region": "San Francisco", "hardwareUnits": 22, "status": "ACTIVE"},
+  {"name": "Windy City Corp", "email": "sales@windycity.com", "region": "Chicago", "hardwareUnits": 16, "status": "ACTIVE"},
+  {"name": "Emerald Systems", "email": "contact@emerald.com", "region": "Seattle", "hardwareUnits": 14, "status": "ACTIVE"},
+  {"name": "Boston Dynamics", "email": "info@bostondyn.com", "region": "Boston", "hardwareUnits": 19, "status": "ACTIVE"},
+  {"name": "Lone Star Tech", "email": "sales@lonestar.com", "region": "Dallas", "hardwareUnits": 17, "status": "ACTIVE"},
+  {"name": "Portland Solutions", "email": "hello@portland.com", "region": "Portland", "hardwareUnits": 13, "status": "ACTIVE"},
+  {"name": "Mountain View Corp", "email": "contact@mtview.com", "region": "Denver", "hardwareUnits": 11, "status": "INACTIVE"}
+]
+
+
+
+

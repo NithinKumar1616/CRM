@@ -1,0 +1,5 @@
+com/trasng/bugs/BugsServiceApplication.class
+com/trasng/bugs/repository/BugRepository.class
+com/trasng/bugs/entity/Bug.class
+com/trasng/bugs/controller/BugController.class
+com/trasng/bugs/service/BugService.class

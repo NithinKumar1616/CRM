@@ -1,0 +1,9 @@
+/Users/184nithin/Desktop/Trasng/backend/auth-service/src/main/java/com/trasng/auth/dto/AuthResponse.java
+/Users/184nithin/Desktop/Trasng/backend/auth-service/src/main/java/com/trasng/auth/controller/AuthController.java
+/Users/184nithin/Desktop/Trasng/backend/auth-service/src/main/java/com/trasng/auth/dto/LoginRequest.java
+/Users/184nithin/Desktop/Trasng/backend/auth-service/src/main/java/com/trasng/auth/repository/UserRepository.java
+/Users/184nithin/Desktop/Trasng/backend/auth-service/src/main/java/com/trasng/auth/service/JwtService.java
+/Users/184nithin/Desktop/Trasng/backend/auth-service/src/main/java/com/trasng/auth/dto/RegisterRequest.java
+/Users/184nithin/Desktop/Trasng/backend/auth-service/src/main/java/com/trasng/auth/AuthServiceApplication.java
+/Users/184nithin/Desktop/Trasng/backend/auth-service/src/main/java/com/trasng/auth/config/SecurityConfig.java
+/Users/184nithin/Desktop/Trasng/backend/auth-service/src/main/java/com/trasng/auth/entity/User.java

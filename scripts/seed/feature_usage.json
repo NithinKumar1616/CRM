@@ -1,0 +1,16 @@
+[
+  {"featureName": "Dashboard", "usageCount": 2500},
+  {"featureName": "Customer Management", "usageCount": 1800},
+  {"featureName": "Sales Pipeline", "usageCount": 1500},
+  {"featureName": "Reports", "usageCount": 1200},
+  {"featureName": "Analytics", "usageCount": 1100},
+  {"featureName": "Export", "usageCount": 900},
+  {"featureName": "Search", "usageCount": 850},
+  {"featureName": "Filters", "usageCount": 750},
+  {"featureName": "Notifications", "usageCount": 600},
+  {"featureName": "Settings", "usageCount": 500}
+]
+
+
+
+

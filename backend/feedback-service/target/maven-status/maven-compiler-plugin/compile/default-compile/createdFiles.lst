@@ -1,0 +1,5 @@
+com/trasng/feedback/entity/Feedback.class
+com/trasng/feedback/controller/FeedbackController.class
+com/trasng/feedback/repository/FeedbackRepository.class
+com/trasng/feedback/FeedbackServiceApplication.class
+com/trasng/feedback/service/FeedbackService.class

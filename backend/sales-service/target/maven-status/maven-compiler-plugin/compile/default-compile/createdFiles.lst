@@ -1,0 +1,5 @@
+com/trasng/sales/SalesServiceApplication.class
+com/trasng/sales/entity/Deal.class
+com/trasng/sales/controller/SalesController.class
+com/trasng/sales/service/SalesService.class
+com/trasng/sales/repository/DealRepository.class

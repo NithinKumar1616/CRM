@@ -1,0 +1,13 @@
+[
+  {"customerName": "Acme Corp", "amount": 150000, "status": "CLOSED"},
+  {"customerName": "TechStart Inc", "amount": 120000, "status": "CLOSED"},
+  {"customerName": "Global Systems", "amount": 180000, "status": "CLOSED"},
+  {"customerName": "Metro Solutions", "amount": 250000, "status": "CLOSED"},
+  {"customerName": "Pacific Tech", "amount": 200000, "status": "CLOSED"},
+  {"customerName": "Bay Area Innovations", "amount": 220000, "status": "CLOSED"},
+  {"customerName": "Windy City Corp", "amount": 130000, "status": "PENDING"}
+]
+
+
+
+

@@ -1,0 +1,7 @@
+com/trasng/marketing/MarketingServiceApplication.class
+com/trasng/marketing/service/MarketingService.class
+com/trasng/marketing/entity/Campaign.class
+com/trasng/marketing/repository/CampaignRepository.class
+com/trasng/marketing/repository/ABTestRepository.class
+com/trasng/marketing/entity/ABTest.class
+com/trasng/marketing/controller/MarketingController.class

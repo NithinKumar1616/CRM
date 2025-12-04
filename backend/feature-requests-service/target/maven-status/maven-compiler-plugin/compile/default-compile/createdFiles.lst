@@ -1,0 +1,5 @@
+com/trasng/featurerequests/repository/FeatureRequestRepository.class
+com/trasng/featurerequests/entity/FeatureRequest.class
+com/trasng/featurerequests/FeatureRequestsServiceApplication.class
+com/trasng/featurerequests/controller/FeatureRequestController.class
+com/trasng/featurerequests/service/FeatureRequestService.class

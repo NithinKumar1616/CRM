@@ -1,0 +1,5 @@
+com/trasng/featureusage/controller/FeatureUsageController.class
+com/trasng/featureusage/entity/FeatureUsage.class
+com/trasng/featureusage/repository/FeatureUsageRepository.class
+com/trasng/featureusage/FeatureUsageServiceApplication.class
+com/trasng/featureusage/service/FeatureUsageService.class

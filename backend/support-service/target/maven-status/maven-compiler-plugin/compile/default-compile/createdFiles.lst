@@ -1,0 +1,5 @@
+com/trasng/support/service/SupportService.class
+com/trasng/support/entity/Ticket.class
+com/trasng/support/repository/TicketRepository.class
+com/trasng/support/controller/SupportController.class
+com/trasng/support/SupportServiceApplication.class
